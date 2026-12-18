@@ -13,9 +13,7 @@ showTaxonomies: false
 
 My research focuses on probabilistic AI: how to build learning and decision systems that remain accurate, interpretable, and reliable under uncertainty. I develop methods in amortized inference, Bayesian modeling, and trustworthy AI, with applications to sequential data and information retrieval.
 
-## Research map
-
-Each dot represents a paper. Explore the themes, select a paper to read its summary and follow its link, or switch to **Timeline** to see how my research has evolved. Connections indicate shared research topics, not citations.
+Select a dot to explore a paper, click a theme to filter the map, or switch to **Timeline**. Connections indicate shared research topics, not citations.
 
 {{< research-map >}}
 

@@ -123,3 +123,11 @@
 .rmap .rmap-views a { padding: 5px 8px; border-radius: 5px; }
 .rmap .rmap-views a.rmap-on { background: var(--rmap-mat); }
 .rmap .rmap-pop a:focus-visible, .rmap .rmap-pop button:focus-visible, .rmap .rmap-views a:focus-visible { outline: 2px solid var(--rmap-link); outline-offset: 3px; }
+
+/* Congo article prose is usually limited to 65 characters; let this visualization use the
+   available article width, without widening text or changing any other page. */
+@media (min-width: 768px) {
+  .prose > div:has(> [data-research-map]) { max-width: 100%; }
+  .prose > div:has(> [data-research-map]) > p,
+  .prose > div:has(> [data-research-map]) > ul { max-width: 74ch; }
+}
