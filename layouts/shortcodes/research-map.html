@@ -1,4 +1,5 @@
-{{- /* This shortcode avoids enabling unsafe Markdown HTML globally. */ -}}
+{{- /* This shortcode avoids enabling unsafe Markdown HTML globally. Fingerprint the bundle so updated papers and styles are not held by browser caches. */ -}}
+{{- $version := readFile "static/js/research-map.js" | sha256 -}}
 <div class="not-prose" data-research-map></div>
-<script src="{{ "js/research-map.js" | relURL }}" defer></script>
+<script src="{{ "js/research-map.js" | relURL }}?v={{ $version }}" defer></script>
 <noscript><p>The interactive research map requires JavaScript. <a href="{{ "publications/" | relURL }}">Browse the publication archive instead.</a></p></noscript>
