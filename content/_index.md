@@ -24,7 +24,9 @@ I investigate uncertainty-aware methods for sequential decision-making and causa
 ### Applications
 I collaborate on applications in recommender systems, Math reasoning and evaluation, and scientific ML tasks where uncertainty and calibration matter in deployment.
 
-## Selected publications
+## Selected publications and preprints
+- **Hierarchical Cooperative GFlowNets** (accepted at ICLR; preprint, 2026). Coordinates multiple GFlowNets through a hierarchy to improve complementary exploration and mode coverage. [Preprint](https://arxiv.org/abs/2610.33968)
+- **Prior Predictive Matching for Bayesian LoRA** (preprint, 2026). Derives a rank-aware prior predictive estimator for selecting Bayesian LoRA prior scales before fine-tuning. [Preprint](https://arxiv.org/abs/2610.35457)
 - **On the Identifiability of Tensor Ranks via Prior Predictive Matching** (AISTATS, 2026). Extends prior predictive ideas to tensor rank identifiability with closed-form characterizations. [Paper](https://openreview.net/forum?id=wGHcWy5Te1)
 - **Anomaly detection in time-series via inductive biases in the latent space of conditional normalizing flows** (UAI, 2026). Anomaly detection using conditional normalizing flows with a goodness-of-fit test against prescribed latent dynamics. [Paper](https://arxiv.org/abs/2603.11756)
 - **MATH-PT: A Math Reasoning Benchmark for European and Brazilian Portuguese** (PROPOR, 2026). A benchmark of 1,729 native Portuguese math problems for evaluating mathematical reasoning in LLMs. [Paper](https://aclanthology.org/2026.propor-1.102/)

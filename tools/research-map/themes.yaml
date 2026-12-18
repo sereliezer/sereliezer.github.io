@@ -4,10 +4,10 @@ timeline: switch
 themes:
   - name: Generative inference
     color: '#236e9a'
-    papers: [gfn-divergences, gfn-correctness]
+    papers: [gfn-divergences, gfn-correctness, hcgfn]
   - name: Bayesian modeling
     color: '#527b2e'
-    papers: [prior-mf, tensor-ranks]
+    papers: [prior-mf, tensor-ranks, bayesian-lora]
   - name: Data and temporal models
     color: '#a65b26'
     papers: [metric-search, poisson-recs, session-time, latent-anomalies]
@@ -26,4 +26,8 @@ add:
   - [latent-anomalies, session-time, Probabilistic modeling of sequential data]
   - [latent-anomalies, prior-mf, Model design through predictive and latent behavior]
   - [llm-unlearning, math-pt, Reliable language model evaluation and adaptation]
+  - [hcgfn, gfn-divergences, Training objectives for coordinated GFlowNet exploration]
+  - [hcgfn, gfn-correctness, Correct reward-proportional sampling and distributional accuracy]
+  - [bayesian-lora, prior-mf, Prior predictive moment matching for prior specification]
+  - [bayesian-lora, tensor-ranks, Rank-dependent identifiability and prior predictive behavior]
 ignore_words: [model, models, learning, method, methods, approach, data, results, performance, framework]

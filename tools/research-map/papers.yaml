@@ -179,3 +179,32 @@ papers:
   abstract: A generative state-space model imposes temporal structure on latent trajectories. Testing
     compliance with those dynamics can flag anomalous trajectories even when observation likelihood is
     high.
+- key: hcgfn
+  title: Hierarchical Cooperative GFlowNets
+  handle: Hierarchical cooperative GFNs
+  authors:
+  - Pedro Dall'Antonia
+  - Juan Belieni
+  - Ana Carolina Erthal
+  - Saullo H. G. de Oliveira
+  - Eliezer de Souza da Silva
+  - Diego Mesquita
+  year: 2026
+  status: working
+  venue: Accepted at ICLR · preprint 2026
+  url: https://arxiv.org/abs/2610.33968
+  summary: Coordinates multiple GFlowNets through a hierarchy that encourages complementary exploration, improving mode coverage and target approximation.
+  abstract: A shared classifier adapts the regions explored by independently trained samplers. A normalizer-weighted ensemble rule recovers the reward-proportional target under the stated assumptions.
+- key: bayesian-lora
+  title: Prior Predictive Matching for Bayesian LoRA
+  handle: Bayesian LoRA priors
+  authors:
+  - Tomasz Kuśmierczyk
+  - Eliezer de Souza da Silva
+  - Marcin Sendera
+  year: 2026
+  status: working
+  venue: arXiv preprint
+  url: https://arxiv.org/abs/2610.35457
+  summary: Selects Bayesian LoRA prior scales before fine-tuning by matching prior predictive statistics, with a rank-aware closed-form estimator.
+  abstract: A second-order function-space approximation relates prior predictive fluctuations to the adaptation rank and prior scale. Matching residual covariance yields a prior precision that can be transferred across ranks, with empirical improvements in predictive uncertainty and calibration.
