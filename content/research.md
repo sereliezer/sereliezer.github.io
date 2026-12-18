@@ -1,27 +1,32 @@
 ---
 title: "Research"
+description: "An interactive map of my research in probabilistic AI, from generative inference and Bayesian modeling to trustworthy learning systems."
 date: 2024-07-23T00:00:00Z
 draft: false
+showDate: false
+showAuthor: false
+showTableOfContents: false
+showWordCount: false
+showPagination: false
+showTaxonomies: false
 ---
 
-My research program focuses on probabilistic AI: how to build learning and decision systems that remain accurate, interpretable, and reliable under uncertainty.
+My research focuses on probabilistic AI: how to build learning and decision systems that remain accurate, interpretable, and reliable under uncertainty. I develop methods in amortized inference, Bayesian modeling, and trustworthy AI, with applications to sequential data and information retrieval.
 
-## Thematic areas
+## Research map
 
-### 1) Amortized inference and GFlowNets
-I study the theory and practice of GFlowNets and related generative models, with emphasis on training objectives, stability under balance violations, and correctness assessment.
+Each dot represents a paper. Explore the themes, select a paper to read its summary and follow its link, or switch to **Timeline** to see how my research has evolved. Connections indicate shared research topics, not citations.
 
-### 2) Bayesian modeling and prior predictive methods
-I develop principled methods for prior specification and identifiability, especially for matrix and tensor factorization models. A central question is how prior predictive behavior should guide model design.
+{{< research-map >}}
 
-### 3) Sequential decision-making, causality, and trustworthy AI
-I work on uncertainty-aware approaches for sequential learning and causal discovery, including human-in-the-loop workflows and reliability-oriented evaluation.
+[Publication archive](/publications/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=EK_dBqoAAAAJ)
 
-### 4) Application-driven probabilistic ML
-I collaborate on problems in recommender systems, language technologies, and scientific modeling where calibrated uncertainty improves decisions and deployment safety.
+## Current directions
 
-## Collaborators
+- **Amortized inference and generative models:** training objectives, sampling correctness, and quality-diversity for GFlowNets.
+- **Bayesian modeling:** prior predictive specification, structural identifiability in matrix and tensor models, and dynamical systems.
+- **Trustworthy learning:** uncertainty-aware causal discovery, continual adaptation and unlearning, and reliable language-model evaluation.
 
-I actively collaborate with colleagues at the University of Coimbra, BCAM, Fundação Getulio Vargas (EMAp), and international research groups.
+I welcome collaborations and student projects in these areas. See [Work with me](/work-with-me/) for details.
 
-For publication details, see the [Publications](/publications/) section.
+*Interactive map adapted from [research-map](https://github.com/xuyiqing/research-map) by Yiqing Xu.*

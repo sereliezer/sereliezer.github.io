@@ -8,7 +8,7 @@ Assistant Professor, Department of Informatics Engineering, University of Coimbr
 
 I develop methods in probabilistic AI and machine learning, with emphasis on Bayesian modeling, amortized inference, and principled uncertainty quantification. My current work combines theory and practice across GFlowNets, prior predictive modeling, and trustworthy decision-making systems.
 
-[Publications](/publications/)  · [Contact](/about/#contact)
+[Research map](/research/)  · [Contact](/about/#contact)
 
 ## Research overview
 

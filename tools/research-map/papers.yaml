@@ -1,0 +1,181 @@
+# Selected research outputs; add new papers here and assign their keys in themes.yaml.
+name: Eliezer de Souza da Silva
+title: Research map
+papers:
+- key: metric-search
+  title: Large-scale distributed locality-sensitive hashing for general metric data
+  handle: Parallel Voronoi LSH
+  authors:
+  - Eliezer de Souza da Silva
+  - Thiago Teixeira
+  - George Teodoro
+  - Eduardo Valle
+  year: 2014
+  venue: SISAP
+  url: https://link.springer.com/chapter/10.1007/978-3-319-11988-5_8
+  summary: Distributed locality-sensitive hashing for scalable approximate similarity search in general
+    metric spaces.
+  abstract: Voronoi partitions generalize locality-sensitive hashing beyond vector-specific distance functions;
+    a distributed-memory design reduces communication costs.
+- key: poisson-recs
+  title: Content-Based Social Recommendation with Poisson Matrix Factorization
+  handle: Poisson recommendation
+  authors:
+  - Eliezer de Souza da Silva
+  - Helge Langseth
+  - Heri Ramampiaro
+  year: 2017
+  venue: ECML–PKDD
+  url: https://link.springer.com/chapter/10.1007/978-3-319-71249-9_32
+  summary: Jointly models user preferences, item content and social trust with Poisson matrix factorization.
+  abstract: A variational inference procedure learns latent representations from sparse user–item interactions,
+    content and social links. The method improves top-M recommendations and provides compact latent factors.
+- key: session-time
+  title: 'Time is of the Essence: a Joint Hierarchical RNN and Point Process Model for Time and Item Predictions'
+  handle: Session and return time
+  authors:
+  - Bjørnar Vassøy
+  - Massimiliano Ruocco
+  - Eliezer de Souza da Silva
+  - Erlend Aune
+  year: 2019
+  venue: WSDM
+  url: https://dl.acm.org/doi/abs/10.1145/3289600.3290987
+  summary: A hierarchical recurrent model and temporal point process jointly predict items and when users
+    will return.
+  abstract: The model combines intra-session and inter-session dependencies with a distribution over return-time
+    gaps, improving session-based recommendations and temporal prediction.
+- key: prior-mf
+  title: Prior Specification for Bayesian Matrix Factorization via Prior Predictive Matching
+  handle: Prior predictive matching
+  authors:
+  - Eliezer de Souza da Silva
+  - Tomasz Kuśmierczyk
+  - Marcelo Hartmann
+  - Arto Klami
+  year: 2023
+  venue: JMLR
+  url: https://www.jmlr.org/papers/v24/21-0623.html
+  summary: Specifies Bayesian matrix factorization priors and latent rank by matching prior predictive
+    statistics.
+  abstract: Rather than repeat posterior inference for each hyperparameter setting, prior predictive moment
+    matching identifies hyperparameters analytically in Poisson factorization and via stochastic optimization
+    in hierarchical models.
+- key: gfn-divergences
+  title: On Divergence Measures for Training GFlowNets
+  handle: GFN divergence objectives
+  authors:
+  - Tiago da Silva
+  - Eliezer de Souza da Silva
+  - Diego Mesquita
+  year: 2024
+  venue: NeurIPS
+  url: https://openreview.net/forum?id=N5H4z0Pzvn
+  summary: Unifies GFlowNet training via divergence minimization and develops variance-reduced stochastic
+    gradient estimators.
+  abstract: Rényi, Tsallis and forward/reverse KL divergences produce correct training schemes for generative
+    flow networks. Control variates connect amortized inference and variational approximations and improve
+    training efficiency.
+- key: gfn-correctness
+  title: When do GFlowNets Learn the Right Distribution?
+  handle: When GFlowNets are correct
+  authors:
+  - Tiago da Silva
+  - Rodrigo Barreto Alves
+  - Eliezer de Souza da Silva
+  - Amauri H Souza
+  - Vikas Garg
+  - Samuel Kaski
+  - Diego Mesquita
+  year: 2025
+  venue: ICLR (Spotlight)
+  url: https://openreview.net/forum?id=9GsgCUJtic
+  summary: Characterizes how balance violations and representation limits affect GFlowNet sampling, and
+    proposes a tractable correctness metric.
+  abstract: The study analyzes detailed balance errors and GNN expressiveness for distributions over graphs,
+    with theoretical and empirical results on sampling accuracy.
+  posted: 2024
+- key: math-pt
+  title: 'MATH-PT: A Math Reasoning Benchmark for European and Brazilian Portuguese'
+  handle: MATH-PT
+  authors:
+  - Tiago Teixeira
+  - Ana Carolina Erthal
+  - Juan Belieni
+  - Beatriz Canaverde
+  - Miguel Faria
+  - Diego Mesquita
+  - Eliezer de Souza da Silva
+  - André Martins
+  year: 2026
+  venue: PROPOR
+  url: https://aclanthology.org/2026.propor-1.102/
+  summary: A benchmark of 1,729 native Portuguese math problems to evaluate LLM reasoning in Brazilian
+    and European Portuguese.
+  abstract: The benchmark evaluates mathematical reasoning across Portuguese language varieties using
+    native problems rather than translations.
+- key: tensor-ranks
+  title: On the Identifiability of Tensor Ranks via Prior Predictive Matching
+  handle: Tensor rank identifiability
+  authors:
+  - Eliezer de Souza da Silva
+  - Arto Klami
+  - Diego Mesquita
+  - Iñigo Urteaga
+  year: 2026
+  venue: AISTATS
+  url: https://openreview.net/forum?id=wGHcWy5Te1
+  summary: Establishes when tensor ranks are identifiable from prior predictive statistics and derives
+    closed-form estimators.
+  abstract: Extends Bayesian matrix factorization moment matching to tensor models and studies what structural
+    parameters can be recovered from their prior predictive distributions.
+- key: llm-unlearning
+  title: Orthogonal Gradient Projection for Continual LLM Unlearning
+  handle: Continual LLM unlearning
+  authors:
+  - Juan Belieni
+  - Ana Carolina Erthal
+  - Eliezer de Souza da Silva
+  - Diego Mesquita
+  year: 2026
+  venue: ICLR Workshop on Recursive Self-Improvement
+  url: https://openreview.net/pdf?id=lb6Ce20kl5
+  summary: Uses orthogonal gradient projection to mitigate interference during continual LLM unlearning.
+  abstract: Studies sequential forgetting in language models and the use of gradient constraints to preserve
+    previous unlearning updates.
+- key: expert-causal
+  title: Expert-aided causal discovery of ancestral graphs
+  handle: Expert-aided causal discovery
+  authors:
+  - Tiago da Silva
+  - Bruna Bazaluk
+  - Eliezer de Souza da Silva
+  - António Góis
+  - Salem Lahlou
+  - Dominik Heider
+  - Samuel Kaski
+  - Diego Mesquita
+  - Adèle Helena Ribeiro
+  year: 2026
+  posted: 2023
+  venue: Information Sciences
+  url: https://doi.org/10.1016/j.ins.2026.123816
+  summary: Combines probabilistic causal graph sampling with active expert feedback under latent confounding.
+  abstract: Ancestral GFlowNets represent a distribution over causal graphs, incorporate uncertain expert
+    knowledge and select informative queries to refine causal discovery.
+- key: latent-anomalies
+  title: Anomaly detection in time-series via inductive biases in the latent space of conditional normalizing
+    flows
+  handle: Latent time-series anomalies
+  authors:
+  - David Baumgartner
+  - Eliezer de Souza da Silva
+  - Iñigo Urteaga
+  year: 2026
+  venue: UAI
+  url: https://proceedings.mlr.press/v337/baumgartner26a.html
+  summary: Detects anomalies in time series using goodness-of-fit tests against prescribed latent dynamics
+    in conditional normalizing flows.
+  abstract: A generative state-space model imposes temporal structure on latent trajectories. Testing
+    compliance with those dynamics can flag anomalous trajectories even when observation likelihood is
+    high.

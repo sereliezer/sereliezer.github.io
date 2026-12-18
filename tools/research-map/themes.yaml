@@ -1,0 +1,29 @@
+# Theme names and curated cross-topic links. Each paper has one home theme.
+layout: bubbles
+timeline: switch
+themes:
+  - name: Generative inference
+    color: '#236e9a'
+    papers: [gfn-divergences, gfn-correctness]
+  - name: Bayesian modeling
+    color: '#527b2e'
+    papers: [prior-mf, tensor-ranks]
+  - name: Data and temporal models
+    color: '#a65b26'
+    papers: [metric-search, poisson-recs, session-time, latent-anomalies]
+  - name: Trustworthy AI
+    color: '#8a4fa3'
+    papers: [expert-causal, llm-unlearning, math-pt]
+# Connect complementary research directions, not citation or coauthor relations.
+add:
+  - [gfn-divergences, gfn-correctness, Training objectives and correctness of GFlowNets]
+  - [gfn-correctness, expert-causal, Sampling distributions over causal graphs]
+  - [gfn-divergences, expert-causal, Amortized probabilistic inference using GFlowNets]
+  - [prior-mf, tensor-ranks, Identifiability via prior predictive matching]
+  - [prior-mf, poisson-recs, Bayesian Poisson matrix factorization]
+  - [poisson-recs, session-time, Recommender systems]
+  - [metric-search, poisson-recs, Scalable retrieval and recommendation]
+  - [latent-anomalies, session-time, Probabilistic modeling of sequential data]
+  - [latent-anomalies, prior-mf, Model design through predictive and latent behavior]
+  - [llm-unlearning, math-pt, Reliable language model evaluation and adaptation]
+ignore_words: [model, models, learning, method, methods, approach, data, results, performance, framework]
