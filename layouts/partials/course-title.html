@@ -1,0 +1,5 @@
+{{- if .link -}}
+  <a href="{{ .link | relURL }}">{{ .title }}</a>
+{{- else -}}
+  {{ .title }}
+{{- end -}}

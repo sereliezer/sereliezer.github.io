@@ -1,0 +1,62 @@
+{{ define "main" }}
+  {{ $styles := resources.Get "css/teaching.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+  <div class="teaching">
+    <header class="teach-header">
+      <h1 class="mt-0 text-4xl font-extrabold">{{ .Title }}</h1>
+      <a href="#past">Past teaching <span aria-hidden="true">↓</span></a>
+    </header>
+    <section aria-labelledby="coimbra">
+      <div class="teach-heading">
+        <h2 id="coimbra">University of Coimbra</h2>
+        <span>{{ .Params.year }}</span>
+      </div>
+      {{ range .Params.courses }}
+        <article class="teach-entry">
+          <div class="teach-key"><strong>{{ .short }}</strong> {{ .code }}</div>
+          <div class="teach-info">
+            <h3>{{ partial "course-title.html" . }}</h3>
+            <p class="teach-pt" lang="pt">{{ .pt }}</p>
+            <p class="teach-focus">{{ .focus }}</p>
+          </div>
+          <div class="teach-role">
+            <strong>{{ .role }}</strong>
+            <span>{{ .term }}{{ if .upcoming }} · Upcoming{{ end }}</span>
+          </div>
+        </article>
+      {{ end }}
+    </section>
+    <section aria-labelledby="past" class="teach-history">
+      <div class="teach-heading"><h2 id="past">Past teaching</h2></div>
+      {{ range .Params.past }}
+        <article class="teach-entry">
+          <div class="teach-key">{{ .when }}</div>
+          <div class="teach-info">
+            <h3>{{ partial "course-title.html" . }}</h3>
+            {{ with .pt }}<p class="teach-pt" lang="pt">{{ . }}</p>{{ end }}
+            <p>{{ .institution }}</p>
+            {{ with .materials }}
+              <details>
+                <summary>Slides and notebooks</summary>
+                <ul>
+                  {{ range . }}
+                    <li>
+                      <a href="{{ .pdf }}">{{ .name }} (PDF)</a>
+                      {{ range .notebooks }}
+                        <a href="{{ .url }}">{{ .name }}</a>
+                      {{ end }}
+                    </li>
+                  {{ end }}
+                </ul>
+              </details>
+            {{ end }}
+          </div>
+          <div class="teach-role">
+            <strong>{{ .role }}</strong>
+            {{ if .short }}<span>{{ .short }} · {{ .code }}</span>{{ end }}
+          </div>
+        </article>
+      {{ end }}
+    </section>
+  </div>
+{{ end }}
