@@ -16,6 +16,8 @@
   text-underline-offset: .2em;
 }
 .teaching a:hover, .teaching summary:hover { text-decoration-thickness: 2px; }
+.teaching h3 a { color: inherit; text-decoration-color: var(--accent); }
+.teaching h3 a:hover, .teaching h3 a:focus-visible { color: var(--accent); }
 .teach-header, .teach-heading {
   display: flex;
   align-items: baseline;
@@ -55,7 +57,6 @@
 .teach-role { text-align: right; }
 .teach-role strong { font-weight: 600; color: var(--accent); }
 .teach-role span, .teach-pt { display: block; margin-top: .18rem; }
-.teach-info .teach-focus { font-size: 1rem; margin-top: .6rem; color: inherit; max-width: 60ch; }
 .teach-history .teach-entry { padding: 1.15rem 0; }
 .teach-history .teach-entry h3 { font-size: 1.08rem; }
 .teach-history .teach-role strong { color: var(--ink-soft); }

@@ -1,45 +1,60 @@
 ---
 title: Teaching
 description: "Courses I teach at the University of Coimbra and past teaching in Portugal, Cabo Verde, Brazil and Norway."
-# Add a link field to an entry when its course site is ready. Leave it out for plain titles.
+# Optional link points to the official catalogue entry for this edition.
 year: "2026–27"
 courses:
   - title: Knowledge and Language
     pt: Conhecimento e Linguagem
     short: CL
     code: "02055971"
+    link: "https://apps.uc.pt/courses/EN/unit/97182/25141/2026-2027?id=5041&type=ram"
     term: Semester 1
     role: Course lead (regente)
-    focus: How can a machine represent what it knows and explain its reasoning in human language?
   - title: Artificial Intelligence and Problem Solving
     pt: Inteligência Artificial e Resolução de Problemas
     short: IARP
     code: "01022560"
+    link: "https://apps.uc.pt/courses/EN/unit/99747/25541/2026-2027?common_core=true&id=12641&type=ram"
     term: Semester 1
     role: Lab instructor (PL)
-    focus: Students choose an AI method from a research paper, implement it and write up their findings.
   - title: Entertainment Computing Workshop
     pt: Oficina de Entretenimento Computacional
     short: OEC
     code: "02056143"
+    link: "https://apps.uc.pt/courses/EN/unit/97199/25144/2026-2027?id=5041&type=ram"
     term: Semester 1
     role: Workshop instructor
-    focus: Students build experimental projects in games, interactive media and AI-assisted creation.
   - title: Artificial Intelligence for Entertainment
     pt: Inteligência Artificial para Entretenimento
     short: IAE
     code: "02056121"
+    link: "https://apps.uc.pt/courses/EN/unit/97197/25144/2026-2027?id=5041&type=ram"
     term: Semester 2
     upcoming: true
     role: Course lead (regente)
-    focus: How can a game generate a level, adapt to a player or give a character believable behaviour?
 past:
+  - when: 3 Aug 2026
+    title: Bayesian Workflow and PPLs
+    institution: Probabilistic AI School (ProbAI) · Vilnius, Lithuania
+    role: Lecturer
+    materials:
+      - name: Bayesian Workflow and PPLs
+        pdf: https://github.com/probabilisticai/probai-2026/blob/main/day-1/ppl_slides.pdf
+        notebooks:
+          - name: Regression
+            url: https://github.com/probabilisticai/probai-2026/blob/main/day-1/ppl1_code_along1_regression.ipynb
+          - name: SIR model
+            url: https://github.com/probabilisticai/probai-2026/blob/main/day-1/ppl1_code_along2__sir_temporal.ipynb
+          - name: Exercises
+            url: https://github.com/probabilisticai/probai-2026/blob/main/day-1/ppl1_exercises_student.ipynb
   - when: Spring 2026
     title: Artificial Intelligence for Entertainment
     pt: Inteligência Artificial para Entretenimento
     institution: University of Coimbra
     short: IAE
     code: "02056121"
+    link: "https://apps.uc.pt/courses/EN/unit/97197/25144/2025-2026?id=5041&type=ram"
     role: Course lead (regente)
   - when: Spring 2026
     title: Artificial Intelligence Fundamentals
@@ -47,6 +62,7 @@ past:
     institution: University of Coimbra
     short: FIA
     code: "01017319"
+    link: "https://apps.uc.pt/courses/EN/unit/89046/25081/2025-2026?common_core=true&id=362&type=ram"
     role: Lab instructor (PL)
   - when: 2025–26
     title: Artificial Intelligence
